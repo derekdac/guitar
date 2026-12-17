@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Download } from 'lucide-react';
 import { PLASTIC_COLOR_SWATCHES } from '../data/presets';
 import { isPickguardCompatible } from '../state/useGuitarConfig';
+import { withBase } from '../utils/assetUrl';
 import type {
   GuitarConfig,
   ModelStageLayers,
@@ -71,24 +72,25 @@ const LayerImage: React.FC<{
   className?: string;
   style?: React.CSSProperties;
 }> = ({ src, alt, className = 'guitar-layer', style }) => {
-  const [displayedSrc, setDisplayedSrc] = useState<string | undefined>(src);
-  const activeReq = useRef<string | undefined>(src);
+  const resolvedSrc = src ? withBase(src) : undefined;
+  const [displayedSrc, setDisplayedSrc] = useState<string | undefined>(resolvedSrc);
+  const activeReq = useRef<string | undefined>(resolvedSrc);
 
   useEffect(() => {
-    activeReq.current = src;
-    if (!src) {
+    activeReq.current = resolvedSrc;
+    if (!resolvedSrc) {
       setDisplayedSrc(undefined);
       return;
     }
-    if (src === displayedSrc) return;
+    if (resolvedSrc === displayedSrc) return;
 
     let cancelled = false;
     const img = new Image();
-    img.src = src;
+    img.src = resolvedSrc;
 
     const commit = () => {
-      if (!cancelled && activeReq.current === src) {
-        setDisplayedSrc(src);
+      if (!cancelled && activeReq.current === resolvedSrc) {
+        setDisplayedSrc(resolvedSrc);
       }
     };
 
@@ -102,7 +104,7 @@ const LayerImage: React.FC<{
     return () => {
       cancelled = true;
     };
-  }, [src, displayedSrc]);
+  }, [resolvedSrc, displayedSrc]);
 
   if (!displayedSrc) return null;
 
@@ -123,7 +125,7 @@ function loadCanvasImage(src: string): Promise<HTMLImageElement | null> {
     img.crossOrigin = 'anonymous';
     img.onload = () => resolve(img);
     img.onerror = () => resolve(null);
-    img.src = src;
+    img.src = withBase(src);
   });
 }
 
@@ -350,8 +352,8 @@ export const GuitarCanvas: React.FC<GuitarCanvasProps> = ({
               className="guitar-layer guitar-layer-body-tint"
               style={{
                 backgroundColor: config.bodyFinish,
-                maskImage: `url(${modelLayers.bodyMask})`,
-                WebkitMaskImage: `url(${modelLayers.bodyMask})`,
+                maskImage: `url(${withBase(modelLayers.bodyMask)})`,
+                WebkitMaskImage: `url(${withBase(modelLayers.bodyMask)})`,
               }}
               aria-hidden="true"
             />
@@ -375,8 +377,8 @@ export const GuitarCanvas: React.FC<GuitarCanvasProps> = ({
             className="guitar-layer guitar-layer-clip"
             style={{
               backgroundColor: '#26262a',
-              maskImage: `url(${modelLayers.pickguardMask})`,
-              WebkitMaskImage: `url(${modelLayers.pickguardMask})`,
+              maskImage: `url(${withBase(modelLayers.pickguardMask)})`,
+              WebkitMaskImage: `url(${withBase(modelLayers.pickguardMask)})`,
             }}
           >
             <LayerImage

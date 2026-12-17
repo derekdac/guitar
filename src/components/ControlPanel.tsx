@@ -10,6 +10,7 @@ import {
   FRETBOARD_OPTIONS,
   PLASTIC_COLOR_SWATCHES,
 } from '../data/presets';
+import { withBase } from '../utils/assetUrl';
 
 interface ControlPanelProps {
   config: GuitarConfig;
@@ -175,7 +176,7 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
                     >
                       <div className="body-thumb">
                         <img
-                          src={imgSrc}
+                          src={withBase(imgSrc)}
                           alt={`${body.name} ${isTeleModel ? 'Telecaster' : 'Stratocaster'} guitar body`}
                           loading="lazy"
                           decoding="async"
@@ -395,7 +396,7 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
                       >
                         <div className="pg-thumb">
                           <img
-                            src={pg.imageUrl}
+                            src={withBase(pg.imageUrl)}
                             alt={`${pg.brand} ${pg.name}`}
                             loading="lazy"
                             decoding="async"

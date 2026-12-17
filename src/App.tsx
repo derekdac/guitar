@@ -3,6 +3,7 @@ import { Check, RotateCcw, Share2 } from 'lucide-react';
 import { GuitarCanvas } from './components/GuitarCanvas';
 import { ControlPanel } from './components/ControlPanel';
 import { MODEL_OPTIONS, BODY_FINISHES, FRETBOARD_OPTIONS } from './data/presets';
+import { withBase } from './utils/assetUrl';
 import {
   isPickguardCompatible,
   resolveCompatiblePickguard,
@@ -23,17 +24,17 @@ export function App() {
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    fetch('/data/pickguards.json')
+    fetch(withBase('/data/pickguards.json'))
       .then((res) => res.json())
       .then((data: PickguardCatalogItem[]) => setCatalog(data))
       .catch(() => setCatalog([]));
 
-    fetch('/data/bodies.json')
+    fetch(withBase('/data/bodies.json'))
       .then((res) => res.json())
       .then((data: BodyCatalogItem[]) => setBodies(data))
       .catch(() => setBodies([]));
 
-    fetch('/data/stage-layers.json')
+    fetch(withBase('/data/stage-layers.json'))
       .then((res) => res.json())
       .then((data: StageLayersManifest) => setStageManifest(data))
       .catch(() => setStageManifest(null));
