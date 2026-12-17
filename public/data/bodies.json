@@ -1,0 +1,110 @@
+[
+  {
+    "id": "3t-sunburst",
+    "name": "3-Tone Sunburst",
+    "type": "burst",
+    "hex": "#E59A28",
+    "stratImageUrl": "/bodies/strat/3t-sunburst.jpg",
+    "teleImageUrl": "/bodies/tele/3t-sunburst.jpg",
+    "secondaryColor": "#9E2A1C",
+    "tertiaryColor": "#191310"
+  },
+  {
+    "id": "2t-sunburst",
+    "name": "2-Tone Sunburst",
+    "type": "burst",
+    "hex": "#E8A838",
+    "stratImageUrl": "/bodies/strat/2t-sunburst.jpg",
+    "teleImageUrl": "/bodies/tele/2t-sunburst.jpg",
+    "secondaryColor": "#5B2C16",
+    "tertiaryColor": "#1C120C"
+  },
+  {
+    "id": "olympic-white",
+    "name": "Olympic White",
+    "type": "solid",
+    "hex": "#F2EFE4",
+    "stratImageUrl": "/bodies/strat/olympic-white.jpg",
+    "teleImageUrl": "/bodies/tele/olympic-white.jpg"
+  },
+  {
+    "id": "buttercream",
+    "name": "Buttercream",
+    "type": "solid",
+    "hex": "#F3E5AB",
+    "stratImageUrl": "/bodies/strat/buttercream.jpg",
+    "teleImageUrl": "/bodies/tele/buttercream.jpg"
+  },
+  {
+    "id": "butterscotch",
+    "name": "Butterscotch Blonde",
+    "type": "solid",
+    "hex": "#E8BA62",
+    "stratImageUrl": "/bodies/strat/butterscotch.jpg",
+    "teleImageUrl": "/bodies/tele/butterscotch.jpg"
+  },
+  {
+    "id": "fiesta-red",
+    "name": "Fiesta Red",
+    "type": "solid",
+    "hex": "#DF483E",
+    "stratImageUrl": "/bodies/strat/fiesta-red.jpg",
+    "teleImageUrl": "/bodies/tele/fiesta-red.jpg"
+  },
+  {
+    "id": "dakota-red",
+    "name": "Candy Apple Red",
+    "type": "solid",
+    "hex": "#A6192E",
+    "stratImageUrl": "/bodies/strat/dakota-red.jpg",
+    "teleImageUrl": "/bodies/tele/dakota-red.jpg"
+  },
+  {
+    "id": "surf-green",
+    "name": "Surf Green",
+    "type": "solid",
+    "hex": "#9ED3C2",
+    "stratImageUrl": "/bodies/strat/surf-green.jpg",
+    "teleImageUrl": "/bodies/tele/surf-green.jpg"
+  },
+  {
+    "id": "shell-pink",
+    "name": "Shell Pink",
+    "type": "solid",
+    "hex": "#F3C8C8",
+    "stratImageUrl": "/bodies/strat/shell-pink.jpg",
+    "teleImageUrl": "/bodies/tele/shell-pink.jpg"
+  },
+  {
+    "id": "lake-placid-blue",
+    "name": "Lake Placid Blue",
+    "type": "solid",
+    "hex": "#2E6295",
+    "stratImageUrl": "/bodies/strat/lake-placid-blue.jpg",
+    "teleImageUrl": "/bodies/tele/lake-placid-blue.jpg"
+  },
+  {
+    "id": "sonic-blue",
+    "name": "Sonic Blue",
+    "type": "solid",
+    "hex": "#A9C8DF",
+    "stratImageUrl": "/bodies/strat/sonic-blue.jpg",
+    "teleImageUrl": "/bodies/tele/sonic-blue.jpg"
+  },
+  {
+    "id": "sherwood-green",
+    "name": "Sherwood Green",
+    "type": "solid",
+    "hex": "#1D5242",
+    "stratImageUrl": "/bodies/strat/sherwood-green.jpg",
+    "teleImageUrl": "/bodies/tele/sherwood-green.jpg"
+  },
+  {
+    "id": "black",
+    "name": "Black",
+    "type": "solid",
+    "hex": "#1A1B1E",
+    "stratImageUrl": "/bodies/strat/black.jpg",
+    "teleImageUrl": "/bodies/tele/black.jpg"
+  }
+]

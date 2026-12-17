@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "stageWidth": 756,
+  "stageHeight": 1344,
+  "models": {
+    "strat-sss": {
+      "model": "strat-sss",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/strat-sss.jpg",
+      "bodyMask": "/layers/strat-sss/body-mask.png",
+      "bodyShading": "/layers/strat-sss/body-shading.webp",
+      "pickguardMask": "/layers/strat-sss/pickguard-mask.png",
+      "pickguardShading": "/layers/strat-sss/pickguard-shading.webp",
+      "stringsTop": "/layers/strat-sss/strings-top.webp",
+      "pickguardBox": {
+        "x": 279,
+        "y": 816,
+        "width": 293,
+        "height": 372
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/strat-sss/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/strat-sss/body/2t-sunburst.webp",
+        "olympic-white": "/layers/strat-sss/body/olympic-white.webp",
+        "buttercream": "/layers/strat-sss/body/buttercream.webp",
+        "butterscotch": "/layers/strat-sss/body/butterscotch.webp",
+        "fiesta-red": "/layers/strat-sss/body/fiesta-red.webp",
+        "dakota-red": "/layers/strat-sss/body/dakota-red.webp",
+        "surf-green": "/layers/strat-sss/body/surf-green.webp",
+        "shell-pink": "/layers/strat-sss/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/strat-sss/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/strat-sss/body/sonic-blue.webp",
+        "sherwood-green": "/layers/strat-sss/body/sherwood-green.webp",
+        "black": "/layers/strat-sss/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/strat-sss/fretboard/maple.webp",
+        "roasted-maple": "/layers/strat-sss/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/strat-sss/fretboard/rosewood.webp",
+        "ebony": "/layers/strat-sss/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/strat-sss/hardware/chrome.webp",
+        "gold": "/layers/strat-sss/hardware/gold.webp",
+        "black": "/layers/strat-sss/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/strat-sss/pickups/white.webp",
+        "parchment": "/layers/strat-sss/pickups/parchment.webp",
+        "aged-white": "/layers/strat-sss/pickups/aged-white.webp",
+        "cream": "/layers/strat-sss/pickups/cream.webp",
+        "mint": "/layers/strat-sss/pickups/mint.webp",
+        "black": "/layers/strat-sss/pickups/black.webp",
+        "chrome": "/layers/strat-sss/pickups/chrome.webp",
+        "gold": "/layers/strat-sss/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/strat-sss/knobs/white.webp",
+        "parchment": "/layers/strat-sss/knobs/parchment.webp",
+        "aged-white": "/layers/strat-sss/knobs/aged-white.webp",
+        "cream": "/layers/strat-sss/knobs/cream.webp",
+        "mint": "/layers/strat-sss/knobs/mint.webp",
+        "black": "/layers/strat-sss/knobs/black.webp",
+        "chrome": "/layers/strat-sss/knobs/chrome.webp",
+        "gold": "/layers/strat-sss/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/strat-sss/switch/white.webp",
+        "parchment": "/layers/strat-sss/switch/parchment.webp",
+        "aged-white": "/layers/strat-sss/switch/aged-white.webp",
+        "cream": "/layers/strat-sss/switch/cream.webp",
+        "mint": "/layers/strat-sss/switch/mint.webp",
+        "black": "/layers/strat-sss/switch/black.webp",
+        "chrome": "/layers/strat-sss/switch/chrome.webp",
+        "gold": "/layers/strat-sss/switch/gold.webp"
+      }
+    },
+    "strat-hss": {
+      "model": "strat-hss",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/strat-hss.jpg",
+      "bodyMask": "/layers/strat-hss/body-mask.png",
+      "bodyShading": "/layers/strat-hss/body-shading.webp",
+      "pickguardMask": "/layers/strat-hss/pickguard-mask.png",
+      "pickguardShading": "/layers/strat-hss/pickguard-shading.webp",
+      "stringsTop": "/layers/strat-hss/strings-top.webp",
+      "pickguardBox": {
+        "x": 279,
+        "y": 816,
+        "width": 293,
+        "height": 372
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/strat-hss/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/strat-hss/body/2t-sunburst.webp",
+        "olympic-white": "/layers/strat-hss/body/olympic-white.webp",
+        "buttercream": "/layers/strat-hss/body/buttercream.webp",
+        "butterscotch": "/layers/strat-hss/body/butterscotch.webp",
+        "fiesta-red": "/layers/strat-hss/body/fiesta-red.webp",
+        "dakota-red": "/layers/strat-hss/body/dakota-red.webp",
+        "surf-green": "/layers/strat-hss/body/surf-green.webp",
+        "shell-pink": "/layers/strat-hss/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/strat-hss/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/strat-hss/body/sonic-blue.webp",
+        "sherwood-green": "/layers/strat-hss/body/sherwood-green.webp",
+        "black": "/layers/strat-hss/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/strat-hss/fretboard/maple.webp",
+        "roasted-maple": "/layers/strat-hss/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/strat-hss/fretboard/rosewood.webp",
+        "ebony": "/layers/strat-hss/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/strat-hss/hardware/chrome.webp",
+        "gold": "/layers/strat-hss/hardware/gold.webp",
+        "black": "/layers/strat-hss/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/strat-hss/pickups/white.webp",
+        "parchment": "/layers/strat-hss/pickups/parchment.webp",
+        "aged-white": "/layers/strat-hss/pickups/aged-white.webp",
+        "cream": "/layers/strat-hss/pickups/cream.webp",
+        "mint": "/layers/strat-hss/pickups/mint.webp",
+        "black": "/layers/strat-hss/pickups/black.webp",
+        "chrome": "/layers/strat-hss/pickups/chrome.webp",
+        "gold": "/layers/strat-hss/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/strat-hss/knobs/white.webp",
+        "parchment": "/layers/strat-hss/knobs/parchment.webp",
+        "aged-white": "/layers/strat-hss/knobs/aged-white.webp",
+        "cream": "/layers/strat-hss/knobs/cream.webp",
+        "mint": "/layers/strat-hss/knobs/mint.webp",
+        "black": "/layers/strat-hss/knobs/black.webp",
+        "chrome": "/layers/strat-hss/knobs/chrome.webp",
+        "gold": "/layers/strat-hss/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/strat-hss/switch/white.webp",
+        "parchment": "/layers/strat-hss/switch/parchment.webp",
+        "aged-white": "/layers/strat-hss/switch/aged-white.webp",
+        "cream": "/layers/strat-hss/switch/cream.webp",
+        "mint": "/layers/strat-hss/switch/mint.webp",
+        "black": "/layers/strat-hss/switch/black.webp",
+        "chrome": "/layers/strat-hss/switch/chrome.webp",
+        "gold": "/layers/strat-hss/switch/gold.webp"
+      }
+    },
+    "strat-hh": {
+      "model": "strat-hh",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/strat-hh.jpg",
+      "bodyMask": "/layers/strat-hh/body-mask.png",
+      "bodyShading": "/layers/strat-hh/body-shading.webp",
+      "pickguardMask": "/layers/strat-hh/pickguard-mask.png",
+      "pickguardShading": "/layers/strat-hh/pickguard-shading.webp",
+      "stringsTop": "/layers/strat-hh/strings-top.webp",
+      "pickguardBox": {
+        "x": 279,
+        "y": 816,
+        "width": 293,
+        "height": 372
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/strat-hh/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/strat-hh/body/2t-sunburst.webp",
+        "olympic-white": "/layers/strat-hh/body/olympic-white.webp",
+        "buttercream": "/layers/strat-hh/body/buttercream.webp",
+        "butterscotch": "/layers/strat-hh/body/butterscotch.webp",
+        "fiesta-red": "/layers/strat-hh/body/fiesta-red.webp",
+        "dakota-red": "/layers/strat-hh/body/dakota-red.webp",
+        "surf-green": "/layers/strat-hh/body/surf-green.webp",
+        "shell-pink": "/layers/strat-hh/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/strat-hh/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/strat-hh/body/sonic-blue.webp",
+        "sherwood-green": "/layers/strat-hh/body/sherwood-green.webp",
+        "black": "/layers/strat-hh/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/strat-hh/fretboard/maple.webp",
+        "roasted-maple": "/layers/strat-hh/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/strat-hh/fretboard/rosewood.webp",
+        "ebony": "/layers/strat-hh/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/strat-hh/hardware/chrome.webp",
+        "gold": "/layers/strat-hh/hardware/gold.webp",
+        "black": "/layers/strat-hh/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/strat-hh/pickups/white.webp",
+        "parchment": "/layers/strat-hh/pickups/parchment.webp",
+        "aged-white": "/layers/strat-hh/pickups/aged-white.webp",
+        "cream": "/layers/strat-hh/pickups/cream.webp",
+        "mint": "/layers/strat-hh/pickups/mint.webp",
+        "black": "/layers/strat-hh/pickups/black.webp",
+        "chrome": "/layers/strat-hh/pickups/chrome.webp",
+        "gold": "/layers/strat-hh/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/strat-hh/knobs/white.webp",
+        "parchment": "/layers/strat-hh/knobs/parchment.webp",
+        "aged-white": "/layers/strat-hh/knobs/aged-white.webp",
+        "cream": "/layers/strat-hh/knobs/cream.webp",
+        "mint": "/layers/strat-hh/knobs/mint.webp",
+        "black": "/layers/strat-hh/knobs/black.webp",
+        "chrome": "/layers/strat-hh/knobs/chrome.webp",
+        "gold": "/layers/strat-hh/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/strat-hh/switch/white.webp",
+        "parchment": "/layers/strat-hh/switch/parchment.webp",
+        "aged-white": "/layers/strat-hh/switch/aged-white.webp",
+        "cream": "/layers/strat-hh/switch/cream.webp",
+        "mint": "/layers/strat-hh/switch/mint.webp",
+        "black": "/layers/strat-hh/switch/black.webp",
+        "chrome": "/layers/strat-hh/switch/chrome.webp",
+        "gold": "/layers/strat-hh/switch/gold.webp"
+      }
+    },
+    "tele-ss": {
+      "model": "tele-ss",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/tele-ss.jpg",
+      "bodyMask": "/layers/tele-ss/body-mask.png",
+      "bodyShading": "/layers/tele-ss/body-shading.webp",
+      "pickguardMask": "/layers/tele-ss/pickguard-mask.png",
+      "pickguardShading": "/layers/tele-ss/pickguard-shading.webp",
+      "stringsTop": "/layers/tele-ss/strings-top.webp",
+      "pickguardBox": {
+        "x": 266,
+        "y": 796,
+        "width": 284,
+        "height": 246
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/tele-ss/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/tele-ss/body/2t-sunburst.webp",
+        "olympic-white": "/layers/tele-ss/body/olympic-white.webp",
+        "buttercream": "/layers/tele-ss/body/buttercream.webp",
+        "butterscotch": "/layers/tele-ss/body/butterscotch.webp",
+        "fiesta-red": "/layers/tele-ss/body/fiesta-red.webp",
+        "dakota-red": "/layers/tele-ss/body/dakota-red.webp",
+        "surf-green": "/layers/tele-ss/body/surf-green.webp",
+        "shell-pink": "/layers/tele-ss/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/tele-ss/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/tele-ss/body/sonic-blue.webp",
+        "sherwood-green": "/layers/tele-ss/body/sherwood-green.webp",
+        "black": "/layers/tele-ss/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/tele-ss/fretboard/maple.webp",
+        "roasted-maple": "/layers/tele-ss/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/tele-ss/fretboard/rosewood.webp",
+        "ebony": "/layers/tele-ss/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/tele-ss/hardware/chrome.webp",
+        "gold": "/layers/tele-ss/hardware/gold.webp",
+        "black": "/layers/tele-ss/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/tele-ss/pickups/white.webp",
+        "parchment": "/layers/tele-ss/pickups/parchment.webp",
+        "aged-white": "/layers/tele-ss/pickups/aged-white.webp",
+        "cream": "/layers/tele-ss/pickups/cream.webp",
+        "mint": "/layers/tele-ss/pickups/mint.webp",
+        "black": "/layers/tele-ss/pickups/black.webp",
+        "chrome": "/layers/tele-ss/pickups/chrome.webp",
+        "gold": "/layers/tele-ss/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/tele-ss/knobs/white.webp",
+        "parchment": "/layers/tele-ss/knobs/parchment.webp",
+        "aged-white": "/layers/tele-ss/knobs/aged-white.webp",
+        "cream": "/layers/tele-ss/knobs/cream.webp",
+        "mint": "/layers/tele-ss/knobs/mint.webp",
+        "black": "/layers/tele-ss/knobs/black.webp",
+        "chrome": "/layers/tele-ss/knobs/chrome.webp",
+        "gold": "/layers/tele-ss/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/tele-ss/switch/white.webp",
+        "parchment": "/layers/tele-ss/switch/parchment.webp",
+        "aged-white": "/layers/tele-ss/switch/aged-white.webp",
+        "cream": "/layers/tele-ss/switch/cream.webp",
+        "mint": "/layers/tele-ss/switch/mint.webp",
+        "black": "/layers/tele-ss/switch/black.webp",
+        "chrome": "/layers/tele-ss/switch/chrome.webp",
+        "gold": "/layers/tele-ss/switch/gold.webp"
+      }
+    },
+    "tele-deluxe": {
+      "model": "tele-deluxe",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/tele-deluxe.jpg",
+      "bodyMask": "/layers/tele-deluxe/body-mask.png",
+      "bodyShading": "/layers/tele-deluxe/body-shading.webp",
+      "pickguardMask": "/layers/tele-deluxe/pickguard-mask.png",
+      "pickguardShading": "/layers/tele-deluxe/pickguard-shading.webp",
+      "stringsTop": "/layers/tele-deluxe/strings-top.webp",
+      "pickguardBox": {
+        "x": 212,
+        "y": 795,
+        "width": 363,
+        "height": 481
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/tele-deluxe/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/tele-deluxe/body/2t-sunburst.webp",
+        "olympic-white": "/layers/tele-deluxe/body/olympic-white.webp",
+        "buttercream": "/layers/tele-deluxe/body/buttercream.webp",
+        "butterscotch": "/layers/tele-deluxe/body/butterscotch.webp",
+        "fiesta-red": "/layers/tele-deluxe/body/fiesta-red.webp",
+        "dakota-red": "/layers/tele-deluxe/body/dakota-red.webp",
+        "surf-green": "/layers/tele-deluxe/body/surf-green.webp",
+        "shell-pink": "/layers/tele-deluxe/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/tele-deluxe/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/tele-deluxe/body/sonic-blue.webp",
+        "sherwood-green": "/layers/tele-deluxe/body/sherwood-green.webp",
+        "black": "/layers/tele-deluxe/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/tele-deluxe/fretboard/maple.webp",
+        "roasted-maple": "/layers/tele-deluxe/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/tele-deluxe/fretboard/rosewood.webp",
+        "ebony": "/layers/tele-deluxe/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/tele-deluxe/hardware/chrome.webp",
+        "gold": "/layers/tele-deluxe/hardware/gold.webp",
+        "black": "/layers/tele-deluxe/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/tele-deluxe/pickups/white.webp",
+        "parchment": "/layers/tele-deluxe/pickups/parchment.webp",
+        "aged-white": "/layers/tele-deluxe/pickups/aged-white.webp",
+        "cream": "/layers/tele-deluxe/pickups/cream.webp",
+        "mint": "/layers/tele-deluxe/pickups/mint.webp",
+        "black": "/layers/tele-deluxe/pickups/black.webp",
+        "chrome": "/layers/tele-deluxe/pickups/chrome.webp",
+        "gold": "/layers/tele-deluxe/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/tele-deluxe/knobs/white.webp",
+        "parchment": "/layers/tele-deluxe/knobs/parchment.webp",
+        "aged-white": "/layers/tele-deluxe/knobs/aged-white.webp",
+        "cream": "/layers/tele-deluxe/knobs/cream.webp",
+        "mint": "/layers/tele-deluxe/knobs/mint.webp",
+        "black": "/layers/tele-deluxe/knobs/black.webp",
+        "chrome": "/layers/tele-deluxe/knobs/chrome.webp",
+        "gold": "/layers/tele-deluxe/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/tele-deluxe/switch/white.webp",
+        "parchment": "/layers/tele-deluxe/switch/parchment.webp",
+        "aged-white": "/layers/tele-deluxe/switch/aged-white.webp",
+        "cream": "/layers/tele-deluxe/switch/cream.webp",
+        "mint": "/layers/tele-deluxe/switch/mint.webp",
+        "black": "/layers/tele-deluxe/switch/black.webp",
+        "chrome": "/layers/tele-deluxe/switch/chrome.webp",
+        "gold": "/layers/tele-deluxe/switch/gold.webp"
+      }
+    },
+    "tele-thinline": {
+      "model": "tele-thinline",
+      "width": 756,
+      "height": 1344,
+      "baseImage": "/assets/tele-thinline.jpg",
+      "bodyMask": "/layers/tele-thinline/body-mask.png",
+      "bodyShading": "/layers/tele-thinline/body-shading.webp",
+      "pickguardMask": "/layers/tele-thinline/pickguard-mask.png",
+      "pickguardShading": "/layers/tele-thinline/pickguard-shading.webp",
+      "stringsTop": "/layers/tele-thinline/strings-top.webp",
+      "pickguardBox": {
+        "x": 293,
+        "y": 797,
+        "width": 257,
+        "height": 245
+      },
+      "bodyFinishes": {
+        "3t-sunburst": "/layers/tele-thinline/body/3t-sunburst.webp",
+        "2t-sunburst": "/layers/tele-thinline/body/2t-sunburst.webp",
+        "olympic-white": "/layers/tele-thinline/body/olympic-white.webp",
+        "buttercream": "/layers/tele-thinline/body/buttercream.webp",
+        "butterscotch": "/layers/tele-thinline/body/butterscotch.webp",
+        "fiesta-red": "/layers/tele-thinline/body/fiesta-red.webp",
+        "dakota-red": "/layers/tele-thinline/body/dakota-red.webp",
+        "surf-green": "/layers/tele-thinline/body/surf-green.webp",
+        "shell-pink": "/layers/tele-thinline/body/shell-pink.webp",
+        "lake-placid-blue": "/layers/tele-thinline/body/lake-placid-blue.webp",
+        "sonic-blue": "/layers/tele-thinline/body/sonic-blue.webp",
+        "sherwood-green": "/layers/tele-thinline/body/sherwood-green.webp",
+        "black": "/layers/tele-thinline/body/black.webp"
+      },
+      "fretboards": {
+        "maple": "/layers/tele-thinline/fretboard/maple.webp",
+        "roasted-maple": "/layers/tele-thinline/fretboard/roasted-maple.webp",
+        "rosewood": "/layers/tele-thinline/fretboard/rosewood.webp",
+        "ebony": "/layers/tele-thinline/fretboard/ebony.webp"
+      },
+      "hardware": {
+        "chrome": "/layers/tele-thinline/hardware/chrome.webp",
+        "gold": "/layers/tele-thinline/hardware/gold.webp",
+        "black": "/layers/tele-thinline/hardware/black.webp"
+      },
+      "pickups": {
+        "white": "/layers/tele-thinline/pickups/white.webp",
+        "parchment": "/layers/tele-thinline/pickups/parchment.webp",
+        "aged-white": "/layers/tele-thinline/pickups/aged-white.webp",
+        "cream": "/layers/tele-thinline/pickups/cream.webp",
+        "mint": "/layers/tele-thinline/pickups/mint.webp",
+        "black": "/layers/tele-thinline/pickups/black.webp",
+        "chrome": "/layers/tele-thinline/pickups/chrome.webp",
+        "gold": "/layers/tele-thinline/pickups/gold.webp"
+      },
+      "knobs": {
+        "white": "/layers/tele-thinline/knobs/white.webp",
+        "parchment": "/layers/tele-thinline/knobs/parchment.webp",
+        "aged-white": "/layers/tele-thinline/knobs/aged-white.webp",
+        "cream": "/layers/tele-thinline/knobs/cream.webp",
+        "mint": "/layers/tele-thinline/knobs/mint.webp",
+        "black": "/layers/tele-thinline/knobs/black.webp",
+        "chrome": "/layers/tele-thinline/knobs/chrome.webp",
+        "gold": "/layers/tele-thinline/knobs/gold.webp"
+      },
+      "switch": {
+        "white": "/layers/tele-thinline/switch/white.webp",
+        "parchment": "/layers/tele-thinline/switch/parchment.webp",
+        "aged-white": "/layers/tele-thinline/switch/aged-white.webp",
+        "cream": "/layers/tele-thinline/switch/cream.webp",
+        "mint": "/layers/tele-thinline/switch/mint.webp",
+        "black": "/layers/tele-thinline/switch/black.webp",
+        "chrome": "/layers/tele-thinline/switch/chrome.webp",
+        "gold": "/layers/tele-thinline/switch/gold.webp"
+      }
+    }
+  },
+  "pickguardTemplates": {
+    "strat": {
+      "x": 279,
+      "y": 816,
+      "width": 293,
+      "height": 372
+    },
+    "tele-ss": {
+      "x": 266,
+      "y": 796,
+      "width": 284,
+      "height": 246
+    },
+    "tele-thinline": {
+      "x": 293,
+      "y": 797,
+      "width": 257,
+      "height": 245
+    },
+    "tele-deluxe": {
+      "x": 212,
+      "y": 795,
+      "width": 363,
+      "height": 481
+    }
+  }
+}
